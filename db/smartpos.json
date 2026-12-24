@@ -1573,6 +1573,31 @@
       "total": 2138400,
       "cost": 142000,
       "payment": "transfer"
+    },
+    {
+      "id": "HD1038",
+      "createdAt": "2026-12-24T15:01:42.727Z",
+      "customerId": "",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Bịch",
+          "qty": 1,
+          "price": 15000,
+          "cost": 9000
+        }
+      ],
+      "subtotal": 15000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 1200,
+      "total": 16200,
+      "cost": 9000,
+      "payment": "transfer"
     }
   ],
   "unitsSuggest": [
@@ -1583,5 +1608,5 @@
     "kg",
     "chai"
   ],
-  "updatedAt": "2026-12-24T14:56:10.899Z"
+  "updatedAt": "2026-12-24T15:01:58.728Z"
 }
