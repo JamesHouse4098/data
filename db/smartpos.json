@@ -1,0 +1,1587 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "SP001",
+      "name": "Kem đánh răng P/S 100g",
+      "cost": 7000,
+      "units": [
+        {
+          "name": "Hộp",
+          "price": 10000
+        },
+        {
+          "name": "Thùng",
+          "price": 80000
+        }
+      ],
+      "note": "Hàng tiêu dùng"
+    },
+    {
+      "id": "SP002",
+      "name": "Nước mắm Nam Ngư 500ml",
+      "cost": 18000,
+      "units": [
+        {
+          "name": "Chai",
+          "price": 25000
+        },
+        {
+          "name": "Thùng",
+          "price": 280000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP003",
+      "name": "Mì Hảo Hảo tôm chua cay",
+      "cost": 3200,
+      "units": [
+        {
+          "name": "Gói",
+          "price": 4500
+        },
+        {
+          "name": "Thùng",
+          "price": 105000
+        }
+      ],
+      "note": "Bán chạy"
+    },
+    {
+      "id": "SP004",
+      "name": "Sữa tươi Vinamilk 180ml",
+      "cost": 6500,
+      "units": [
+        {
+          "name": "Hộp",
+          "price": 9000
+        },
+        {
+          "name": "Lốc",
+          "price": 52000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP005",
+      "name": "Cà phê G7 3in1",
+      "cost": 2200,
+      "units": [
+        {
+          "name": "Gói",
+          "price": 3500
+        },
+        {
+          "name": "Hộp",
+          "price": 42000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP006",
+      "name": "Trà xanh Oishi 500ml",
+      "cost": 6000,
+      "units": [
+        {
+          "name": "Chai",
+          "price": 10000
+        },
+        {
+          "name": "Thùng",
+          "price": 220000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP007",
+      "name": "Bánh Oreo 133g",
+      "cost": 14000,
+      "units": [
+        {
+          "name": "Gói",
+          "price": 21000
+        },
+        {
+          "name": "Thùng",
+          "price": 380000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP008",
+      "name": "Dầu gội Clear 170ml",
+      "cost": 38000,
+      "units": [
+        {
+          "name": "Chai",
+          "price": 52000
+        },
+        {
+          "name": "Thùng",
+          "price": 480000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP009",
+      "name": "Bột giặt Omo 800g",
+      "cost": 42000,
+      "units": [
+        {
+          "name": "Túi",
+          "price": 58000
+        },
+        {
+          "name": "Thùng",
+          "price": 540000
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "SP010",
+      "name": "Khăn giấy Pulppy 2 lớp",
+      "cost": 9000,
+      "units": [
+        {
+          "name": "Bịch",
+          "price": 15000
+        },
+        {
+          "name": "Lốc",
+          "price": 130000
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "customers": [
+    {
+      "id": "KH001",
+      "name": "Khách lẻ",
+      "type": "Thường",
+      "phone": "",
+      "address": "",
+      "note": "Khách vãng lai"
+    },
+    {
+      "id": "KH002",
+      "name": "Nguyễn Thị Lan",
+      "type": "VIP",
+      "phone": "0901 234 567",
+      "address": "12 Nguyễn Huệ, Q.1, TP.HCM",
+      "note": "Mua sỉ hàng tháng"
+    },
+    {
+      "id": "KH003",
+      "name": "Cửa hàng Tạp hóa Bình Minh",
+      "type": "Sỉ",
+      "phone": "0912 888 222",
+      "address": "45 Lê Lợi, Q.3, TP.HCM",
+      "note": "Giao hàng thứ 3"
+    },
+    {
+      "id": "KH004",
+      "name": "Trần Văn Hùng",
+      "type": "Thường",
+      "phone": "0938 111 999",
+      "address": "88 Cách Mạng Tháng 8, Q.10",
+      "note": ""
+    },
+    {
+      "id": "KH005",
+      "name": "Đại lý Phú Quý",
+      "type": "Sỉ",
+      "phone": "0967 454 121",
+      "address": "23 Quốc lộ 13, Thủ Đức",
+      "note": "Công nợ 30 ngày"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "DC001",
+      "code": "WELCOME10",
+      "name": "Chào mừng khách mới",
+      "type": "percent",
+      "value": 10,
+      "customerType": "all",
+      "start": "2026-11-24",
+      "end": "2027-01-23",
+      "active": true
+    },
+    {
+      "id": "DC002",
+      "code": "VIP15",
+      "name": "Ưu đãi khách VIP",
+      "type": "percent",
+      "value": 15,
+      "customerType": "VIP",
+      "start": "2026-12-04",
+      "end": "2027-02-22",
+      "active": true
+    },
+    {
+      "id": "DC003",
+      "code": "SI50K",
+      "name": "Giảm 50.000đ cho đơn sỉ",
+      "type": "amount",
+      "value": 50000,
+      "customerType": "Sỉ",
+      "start": "2026-12-14",
+      "end": "2027-01-13",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "HD1000",
+      "createdAt": "2026-12-15T02:05:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Bịch",
+          "qty": 1,
+          "price": 15000,
+          "cost": 9000
+        },
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 105000,
+          "cost": 3200
+        },
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 25000,
+          "cost": 18000
+        }
+      ],
+      "subtotal": 405000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 32400,
+      "total": 437400,
+      "cost": 72600,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1004",
+      "createdAt": "2026-12-15T03:32:00.000Z",
+      "customerId": "KH002",
+      "customerName": "Nguyễn Thị Lan",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 1,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 2,
+          "price": 58000,
+          "cost": 42000
+        }
+      ],
+      "subtotal": 137000,
+      "discountCode": "WELCOME10",
+      "discountName": "Chào mừng khách mới",
+      "discountAmount": 13700,
+      "vatPercent": 8,
+      "vatAmount": 9864,
+      "total": 133164,
+      "cost": 98000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1002",
+      "createdAt": "2026-12-15T05:08:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 280000,
+          "cost": 18000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 2,
+          "price": 10000,
+          "cost": 6000
+        }
+      ],
+      "subtotal": 300000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 24000,
+      "total": 324000,
+      "cost": 30000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1001",
+      "createdAt": "2026-12-15T06:32:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 480000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Lốc",
+          "qty": 3,
+          "price": 52000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Chai",
+          "qty": 1,
+          "price": 52000,
+          "cost": 38000
+        }
+      ],
+      "subtotal": 688000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 55040,
+      "total": 743040,
+      "cost": 95500,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1003",
+      "createdAt": "2026-12-15T11:09:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 1,
+          "price": 3500,
+          "cost": 2200
+        }
+      ],
+      "subtotal": 3500,
+      "discountCode": "SI50K",
+      "discountName": "Giảm 50.000đ cho đơn sỉ",
+      "discountAmount": 3500,
+      "vatPercent": 8,
+      "vatAmount": 0,
+      "total": 0,
+      "cost": 2200,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1005",
+      "createdAt": "2026-12-16T03:44:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Hộp",
+          "qty": 3,
+          "price": 9000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 42000,
+          "cost": 2200
+        }
+      ],
+      "subtotal": 69000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 5520,
+      "total": 74520,
+      "cost": 21700,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1008",
+      "createdAt": "2026-12-16T05:41:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 105000,
+          "cost": 3200
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 42000,
+          "cost": 2200
+        }
+      ],
+      "subtotal": 147000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 11760,
+      "total": 158760,
+      "cost": 5400,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1007",
+      "createdAt": "2026-12-16T11:53:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 105000,
+          "cost": 3200
+        },
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 52000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 10000,
+          "cost": 7000
+        }
+      ],
+      "subtotal": 481000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 38480,
+      "total": 519480,
+      "cost": 130600,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1009",
+      "createdAt": "2026-12-16T13:01:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 9000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 105000,
+          "cost": 3200
+        }
+      ],
+      "subtotal": 114000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 9120,
+      "total": 123120,
+      "cost": 9700,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1006",
+      "createdAt": "2026-12-16T13:19:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 80000,
+          "cost": 7000
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 3500,
+          "cost": 2200
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Hộp",
+          "qty": 2,
+          "price": 42000,
+          "cost": 2200
+        }
+      ],
+      "subtotal": 174500,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 13960,
+      "total": 188460,
+      "cost": 18000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1011",
+      "createdAt": "2026-12-17T01:44:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 2,
+          "price": 3500,
+          "cost": 2200
+        },
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Bịch",
+          "qty": 2,
+          "price": 15000,
+          "cost": 9000
+        }
+      ],
+      "subtotal": 37000,
+      "discountCode": "WELCOME10",
+      "discountName": "Chào mừng khách mới",
+      "discountAmount": 3700,
+      "vatPercent": 8,
+      "vatAmount": 2664,
+      "total": 35964,
+      "cost": 22400,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1013",
+      "createdAt": "2026-12-17T07:52:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 280000,
+          "cost": 18000
+        }
+      ],
+      "subtotal": 840000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 67200,
+      "total": 907200,
+      "cost": 54000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1010",
+      "createdAt": "2026-12-17T08:01:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 1,
+          "price": 10000,
+          "cost": 6000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 540000,
+          "cost": 42000
+        },
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 280000,
+          "cost": 18000
+        }
+      ],
+      "subtotal": 1390000,
+      "discountCode": "WELCOME10",
+      "discountName": "Chào mừng khách mới",
+      "discountAmount": 139000,
+      "vatPercent": 8,
+      "vatAmount": 100080,
+      "total": 1351080,
+      "cost": 102000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1012",
+      "createdAt": "2026-12-17T13:42:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 540000,
+          "cost": 42000
+        }
+      ],
+      "subtotal": 1206000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 96480,
+      "total": 1302480,
+      "cost": 168000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1014",
+      "createdAt": "2026-12-18T10:13:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Lốc",
+          "qty": 3,
+          "price": 130000,
+          "cost": 9000
+        },
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Lốc",
+          "qty": 3,
+          "price": 52000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 480000,
+          "cost": 38000
+        }
+      ],
+      "subtotal": 1026000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 82080,
+      "total": 1108080,
+      "cost": 84500,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1015",
+      "createdAt": "2026-12-18T12:09:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 9000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Hộp",
+          "qty": 3,
+          "price": 10000,
+          "cost": 7000
+        }
+      ],
+      "subtotal": 39000,
+      "discountCode": "SI50K",
+      "discountName": "Giảm 50.000đ cho đơn sỉ",
+      "discountAmount": 39000,
+      "vatPercent": 8,
+      "vatAmount": 0,
+      "total": 0,
+      "cost": 27500,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1016",
+      "createdAt": "2026-12-19T00:56:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 3,
+          "price": 58000,
+          "cost": 42000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 10000,
+          "cost": 6000
+        }
+      ],
+      "subtotal": 204000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 16320,
+      "total": 220320,
+      "cost": 144000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1019",
+      "createdAt": "2026-12-19T06:13:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Chai",
+          "qty": 2,
+          "price": 52000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 1,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 220000,
+          "cost": 6000
+        }
+      ],
+      "subtotal": 565000,
+      "discountCode": "SI50K",
+      "discountName": "Giảm 50.000đ cho đơn sỉ",
+      "discountAmount": 50000,
+      "vatPercent": 8,
+      "vatAmount": 41200,
+      "total": 556200,
+      "cost": 102000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1017",
+      "createdAt": "2026-12-19T09:17:00.000Z",
+      "customerId": "KH002",
+      "customerName": "Nguyễn Thị Lan",
+      "items": [
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Chai",
+          "qty": 2,
+          "price": 52000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Chai",
+          "qty": 1,
+          "price": 25000,
+          "cost": 18000
+        }
+      ],
+      "subtotal": 129000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 10320,
+      "total": 139320,
+      "cost": 94000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1018",
+      "createdAt": "2026-12-19T10:57:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 1,
+          "price": 3500,
+          "cost": 2200
+        },
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Lốc",
+          "qty": 3,
+          "price": 52000,
+          "cost": 6500
+        }
+      ],
+      "subtotal": 159500,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 12760,
+      "total": 172260,
+      "cost": 21700,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1020",
+      "createdAt": "2026-12-20T07:39:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 25000,
+          "cost": 18000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 540000,
+          "cost": 42000
+        }
+      ],
+      "subtotal": 1155000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 92400,
+      "total": 1247400,
+      "cost": 138000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1021",
+      "createdAt": "2026-12-20T13:53:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Lốc",
+          "qty": 1,
+          "price": 130000,
+          "cost": 9000
+        }
+      ],
+      "subtotal": 130000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 10400,
+      "total": 140400,
+      "cost": 9000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1022",
+      "createdAt": "2026-12-21T00:27:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Hộp",
+          "qty": 3,
+          "price": 9000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 3500,
+          "cost": 2200
+        },
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Bịch",
+          "qty": 1,
+          "price": 15000,
+          "cost": 9000
+        }
+      ],
+      "subtotal": 52500,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 4200,
+      "total": 56700,
+      "cost": 35100,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1023",
+      "createdAt": "2026-12-21T02:31:00.000Z",
+      "customerId": "KH002",
+      "customerName": "Nguyễn Thị Lan",
+      "items": [
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 1,
+          "price": 10000,
+          "cost": 6000
+        },
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 280000,
+          "cost": 18000
+        },
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 105000,
+          "cost": 3200
+        }
+      ],
+      "subtotal": 605000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 48400,
+      "total": 653400,
+      "cost": 33600,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1024",
+      "createdAt": "2026-12-21T05:58:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP002",
+          "name": "Nước mắm Nam Ngư 500ml",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 280000,
+          "cost": 18000
+        },
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 380000,
+          "cost": 14000
+        }
+      ],
+      "subtotal": 1420000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 113600,
+      "total": 1533600,
+      "cost": 60000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1025",
+      "createdAt": "2026-12-22T00:51:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 21000,
+          "cost": 14000
+        }
+      ],
+      "subtotal": 63000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 5040,
+      "total": 68040,
+      "cost": 42000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1027",
+      "createdAt": "2026-12-22T04:29:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 220000,
+          "cost": 6000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 2,
+          "price": 58000,
+          "cost": 42000
+        }
+      ],
+      "subtotal": 776000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 62080,
+      "total": 838080,
+      "cost": 102000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1026",
+      "createdAt": "2026-12-22T07:12:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 1,
+          "price": 58000,
+          "cost": 42000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 220000,
+          "cost": 6000
+        },
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 480000,
+          "cost": 38000
+        }
+      ],
+      "subtotal": 2158000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 172640,
+      "total": 2330640,
+      "cost": 174000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1029",
+      "createdAt": "2026-12-22T08:23:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Hộp",
+          "qty": 3,
+          "price": 10000,
+          "cost": 7000
+        }
+      ],
+      "subtotal": 30000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 2400,
+      "total": 32400,
+      "cost": 21000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1028",
+      "createdAt": "2026-12-22T12:33:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Gói",
+          "qty": 2,
+          "price": 21000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Hộp",
+          "qty": 2,
+          "price": 42000,
+          "cost": 2200
+        }
+      ],
+      "subtotal": 189000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 15120,
+      "total": 204120,
+      "cost": 74400,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1030",
+      "createdAt": "2026-12-23T11:17:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Thùng",
+          "qty": 1,
+          "price": 80000,
+          "cost": 7000
+        },
+        {
+          "productId": "SP005",
+          "name": "Cà phê G7 3in1",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 3500,
+          "cost": 2200
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 1,
+          "price": 58000,
+          "cost": 42000
+        }
+      ],
+      "subtotal": 148500,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 11880,
+      "total": 160380,
+      "cost": 55600,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1031",
+      "createdAt": "2026-12-23T12:33:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 80000,
+          "cost": 7000
+        },
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 380000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP003",
+          "name": "Mì Hảo Hảo tôm chua cay",
+          "unit": "Gói",
+          "qty": 3,
+          "price": 4500,
+          "cost": 3200
+        }
+      ],
+      "subtotal": 933500,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 74680,
+      "total": 1008180,
+      "cost": 51600,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1032",
+      "createdAt": "2026-12-23T13:46:00.000Z",
+      "customerId": "KH005",
+      "customerName": "Đại lý Phú Quý",
+      "items": [
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 480000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP009",
+          "name": "Bột giặt Omo 800g",
+          "unit": "Túi",
+          "qty": 1,
+          "price": 58000,
+          "cost": 42000
+        },
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Hộp",
+          "qty": 2,
+          "price": 10000,
+          "cost": 7000
+        }
+      ],
+      "subtotal": 1518000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 121440,
+      "total": 1639440,
+      "cost": 170000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1034",
+      "createdAt": "2026-12-24T00:22:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Lốc",
+          "qty": 2,
+          "price": 52000,
+          "cost": 6500
+        },
+        {
+          "productId": "SP004",
+          "name": "Sữa tươi Vinamilk 180ml",
+          "unit": "Hộp",
+          "qty": 1,
+          "price": 9000,
+          "cost": 6500
+        }
+      ],
+      "subtotal": 113000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 9040,
+      "total": 122040,
+      "cost": 19500,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1035",
+      "createdAt": "2026-12-24T00:36:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Trần Văn Hùng",
+      "items": [
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 10000,
+          "cost": 6000
+        }
+      ],
+      "subtotal": 30000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 2400,
+      "total": 32400,
+      "cost": 18000,
+      "payment": "transfer"
+    },
+    {
+      "id": "HD1036",
+      "createdAt": "2026-12-24T05:33:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 480000,
+          "cost": 38000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 220000,
+          "cost": 6000
+        }
+      ],
+      "subtotal": 2100000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 168000,
+      "total": 2268000,
+      "cost": 132000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1033",
+      "createdAt": "2026-12-24T07:46:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Khách lẻ",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S 100g",
+          "unit": "Hộp",
+          "qty": 3,
+          "price": 10000,
+          "cost": 7000
+        },
+        {
+          "productId": "SP006",
+          "name": "Trà xanh Oishi 500ml",
+          "unit": "Chai",
+          "qty": 3,
+          "price": 10000,
+          "cost": 6000
+        },
+        {
+          "productId": "SP010",
+          "name": "Khăn giấy Pulppy 2 lớp",
+          "unit": "Bịch",
+          "qty": 1,
+          "price": 15000,
+          "cost": 9000
+        }
+      ],
+      "subtotal": 75000,
+      "discountCode": "",
+      "discountName": "",
+      "discountAmount": 0,
+      "vatPercent": 8,
+      "vatAmount": 6000,
+      "total": 81000,
+      "cost": 48000,
+      "payment": "cash"
+    },
+    {
+      "id": "HD1037",
+      "createdAt": "2026-12-24T12:58:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Cửa hàng Tạp hóa Bình Minh",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh Oreo 133g",
+          "unit": "Thùng",
+          "qty": 2,
+          "price": 380000,
+          "cost": 14000
+        },
+        {
+          "productId": "SP008",
+          "name": "Dầu gội Clear 170ml",
+          "unit": "Thùng",
+          "qty": 3,
+          "price": 480000,
+          "cost": 38000
+        }
+      ],
+      "subtotal": 2200000,
+      "discountCode": "WELCOME10",
+      "discountName": "Chào mừng khách mới",
+      "discountAmount": 220000,
+      "vatPercent": 8,
+      "vatAmount": 158400,
+      "total": 2138400,
+      "cost": 142000,
+      "payment": "transfer"
+    }
+  ],
+  "unitsSuggest": [
+    "cái",
+    "hộp",
+    "thùng",
+    "ly",
+    "kg",
+    "chai"
+  ],
+  "updatedAt": "2026-12-24T14:56:10.899Z"
+}
