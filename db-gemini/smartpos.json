@@ -1,0 +1,439 @@
+{
+  "settings": {
+    "storeName": "SmartPOS Minimart",
+    "address": "123 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh",
+    "phone": "0909 123 456",
+    "currency": "VNĐ",
+    "primaryColor": "#2563eb",
+    "units": [
+      "cái",
+      "hộp",
+      "thùng",
+      "ly",
+      "chai",
+      "gói"
+    ],
+    "vatRate": 8,
+    "footerText": "Cảm ơn quý khách đã mua hàng! Hẹn gặp lại.",
+    "printTemplate": "<div style=\"text-align:center;\" bis_skin_checked=\"1\">\n  <div style=\"font-size:18px;font-weight:700;\" bis_skin_checked=\"1\">[TITLE]</div>\n  <div style=\"font-size:12px;color:#475569;\" bis_skin_checked=\"1\">[ADDRESS]</div>\n  <div style=\"font-size:12px;color:#475569;\" bis_skin_checked=\"1\">Ngày in: [DD/MM/YY]</div>\n</div>\n<hr>\n<div style=\"font-size:12.5px;margin-bottom:6px;\" bis_skin_checked=\"1\">\n  <b>Khách hàng:</b> [NAME_CUS]\n</div><div style=\"text-align: center; font-size: 12.5px; margin-bottom: 6px;\" bis_skin_checked=\"1\"><b>Thông tin sản phẩm:</b></div>\n<div bis_skin_checked=\"1\">[TABLE_BUY]</div>\n<hr>\n<div style=\"text-align:right;font-size:13px;\" bis_skin_checked=\"1\">\n  <div bis_skin_checked=\"1\">Thuế VAT: [VAT]</div>\n  <div style=\"font-size:15px;font-weight:700;margin-top:4px;\" bis_skin_checked=\"1\">TỔNG CỘNG: [AMOUNT]</div>\n</div>\n<hr>\n<div style=\"text-align:center;font-size:12px;color:#475569;\" bis_skin_checked=\"1\">[FOOTER]</div><div style=\"text-align:center;font-size:12px;color:#475569;\" bis_skin_checked=\"1\">Đối với thanh toán chuyển khoản, STK:&nbsp; 0071001234567 (Vietcombank)</div><div style=\"text-align:center;font-size:12px;color:#475569;\" bis_skin_checked=\"1\">Made by James Studio - SmartPOS Basic</div>",
+    "bankName": "VCB - Vietcombank",
+    "bankAccount": "0071001234567",
+    "bankOwner": "SMARTPOS MINIMART"
+  },
+  "products": [
+    {
+      "id": "SP001",
+      "name": "Kem đánh răng P/S Bảo Vệ 123",
+      "category": "Chăm sóc cá nhân",
+      "costPrice": 6500,
+      "prices": [
+        {
+          "unit": "hộp",
+          "price": 10000
+        },
+        {
+          "unit": "thùng",
+          "price": 80000
+        }
+      ]
+    },
+    {
+      "id": "SP002",
+      "name": "Nước suối Aquafina 500ml",
+      "category": "Đồ uống",
+      "costPrice": 3500,
+      "prices": [
+        {
+          "unit": "chai",
+          "price": 6000
+        },
+        {
+          "unit": "thùng",
+          "price": 125000
+        }
+      ]
+    },
+    {
+      "id": "SP003",
+      "name": "Cà phê sữa đá SmartCafe",
+      "category": "Đồ uống",
+      "costPrice": 11000,
+      "prices": [
+        {
+          "unit": "ly",
+          "price": 25000
+        }
+      ]
+    },
+    {
+      "id": "SP004",
+      "name": "Mì gói Hảo Hảo Tôm Chua Cay",
+      "category": "Thực phẩm",
+      "costPrice": 3200,
+      "prices": [
+        {
+          "unit": "gói",
+          "price": 5000
+        },
+        {
+          "unit": "thùng",
+          "price": 135000
+        }
+      ]
+    },
+    {
+      "id": "SP005",
+      "name": "Sữa tươi Vinamilk không đường 1L",
+      "category": "Thực phẩm",
+      "costPrice": 28000,
+      "prices": [
+        {
+          "unit": "hộp",
+          "price": 36000
+        },
+        {
+          "unit": "thùng",
+          "price": 410000
+        }
+      ]
+    },
+    {
+      "id": "SP006",
+      "name": "Khăn giấy rút Bless You 250 tờ",
+      "category": "Gia dụng",
+      "costPrice": 14000,
+      "prices": [
+        {
+          "unit": "gói",
+          "price": 22000
+        },
+        {
+          "unit": "thùng",
+          "price": 195000
+        }
+      ]
+    },
+    {
+      "id": "SP007",
+      "name": "Bánh quy bơ Danisa 454g",
+      "category": "Bánh kẹo",
+      "costPrice": 92000,
+      "prices": [
+        {
+          "unit": "hộp",
+          "price": 125000
+        }
+      ]
+    },
+    {
+      "id": "SP008",
+      "name": "Bàn chải đánh răng Colgate",
+      "category": "Chăm sóc cá nhân",
+      "costPrice": 9000,
+      "prices": [
+        {
+          "unit": "cái",
+          "price": 16000
+        },
+        {
+          "unit": "hộp",
+          "price": 170000
+        }
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "id": "KH100",
+      "name": "Nguyễn Văn Mẫu",
+      "type": "VIP",
+      "phone": "0909000111",
+      "address": "TP.HCM",
+      "note": "Khách mẫu"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "KM001",
+      "name": "Ưu đãi Khách VIP 10%",
+      "code": "VIP10",
+      "type": "percent",
+      "value": 10,
+      "targetType": "VIP",
+      "startDate": "2026-11-26",
+      "endDate": "2027-02-24",
+      "active": true
+    },
+    {
+      "id": "KM002",
+      "name": "Chiết khấu Khách Sỉ",
+      "code": "SI50K",
+      "type": "fixed",
+      "value": 50000,
+      "targetType": "Sỉ",
+      "startDate": "2026-12-11",
+      "endDate": "2027-03-26",
+      "active": true
+    },
+    {
+      "id": "KM003",
+      "name": "Giảm giá Khai trương",
+      "code": "HELLO15K",
+      "type": "fixed",
+      "value": 15000,
+      "targetType": "Tất cả",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-25",
+      "active": true
+    },
+    {
+      "id": "KM004",
+      "name": "Tri ân Khách Thường 5%",
+      "code": "THUONG5",
+      "type": "percent",
+      "value": 5,
+      "targetType": "Thường",
+      "startDate": "2026-12-06",
+      "endDate": "2027-02-09",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "HD56171308",
+      "createdAt": "2026-12-26T03:36:11.308Z",
+      "customerId": "KH100",
+      "customerName": "Nguyễn Văn Mẫu",
+      "customerType": "VIP",
+      "paymentMethod": "Tiền mặt",
+      "items": [
+        {
+          "key": "SP005__hộp",
+          "productId": "SP005",
+          "name": "Sữa tươi Vinamilk không đường 1L",
+          "unit": "hộp",
+          "unitPrice": 36000,
+          "costPrice": 28000,
+          "qty": 1
+        },
+        {
+          "key": "SP006__gói",
+          "productId": "SP006",
+          "name": "Khăn giấy rút Bless You 250 tờ",
+          "unit": "gói",
+          "unitPrice": 22000,
+          "costPrice": 14000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 58000,
+      "discountCode": "HELLO15K",
+      "discountAmount": 15000,
+      "vatRate": 8,
+      "vatAmount": 3440,
+      "total": 46440,
+      "profit": 1000
+    },
+    {
+      "id": "HD55831733",
+      "createdAt": "2026-12-26T03:30:31.733Z",
+      "customerId": "",
+      "customerName": "Khách lẻ",
+      "customerType": "Khách lẻ",
+      "paymentMethod": "Tiền mặt",
+      "items": [
+        {
+          "key": "SP005__hộp",
+          "productId": "SP005",
+          "name": "Sữa tươi Vinamilk không đường 1L",
+          "unit": "hộp",
+          "unitPrice": 36000,
+          "costPrice": 28000,
+          "qty": 1
+        },
+        {
+          "key": "SP008__cái",
+          "productId": "SP008",
+          "name": "Bàn chải đánh răng Colgate",
+          "unit": "cái",
+          "unitPrice": 16000,
+          "costPrice": 9000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 52000,
+      "discountCode": "",
+      "discountAmount": 0,
+      "vatRate": 8,
+      "vatAmount": 4160,
+      "total": 56160,
+      "profit": 15000
+    },
+    {
+      "id": "HD20261201",
+      "createdAt": "2026-12-26T02:15:00.000Z",
+      "customerId": "KH001",
+      "customerName": "Nguyễn Minh Anh",
+      "customerType": "VIP",
+      "paymentMethod": "QR Code",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S Bảo Vệ 123",
+          "unit": "thùng",
+          "qty": 1,
+          "unitPrice": 80000,
+          "costPrice": 6500
+        },
+        {
+          "productId": "SP003",
+          "name": "Cà phê sữa đá SmartCafe",
+          "unit": "ly",
+          "qty": 2,
+          "unitPrice": 25000,
+          "costPrice": 11000
+        }
+      ],
+      "subtotal": 130000,
+      "discountCode": "VIP10",
+      "discountAmount": 13000,
+      "vatRate": 8,
+      "vatAmount": 9360,
+      "total": 126360,
+      "profit": 88500
+    },
+    {
+      "id": "HD20261202",
+      "createdAt": "2026-12-26T04:40:00.000Z",
+      "customerId": "KH002",
+      "customerName": "Trần Văn Hùng",
+      "customerType": "Sỉ",
+      "paymentMethod": "Tiền mặt",
+      "items": [
+        {
+          "productId": "SP002",
+          "name": "Nước suối Aquafina 500ml",
+          "unit": "thùng",
+          "qty": 3,
+          "unitPrice": 125000,
+          "costPrice": 84000
+        },
+        {
+          "productId": "SP004",
+          "name": "Mì gói Hảo Hảo Tôm Chua Cay",
+          "unit": "thùng",
+          "qty": 2,
+          "unitPrice": 135000,
+          "costPrice": 96000
+        }
+      ],
+      "subtotal": 645000,
+      "discountCode": "SI50K",
+      "discountAmount": 50000,
+      "vatRate": 8,
+      "vatAmount": 47600,
+      "total": 642600,
+      "profit": 151000
+    },
+    {
+      "id": "HD20261203",
+      "createdAt": "2026-12-26T07:10:00.000Z",
+      "customerId": "",
+      "customerName": "Khách lẻ",
+      "customerType": "Khách lẻ",
+      "paymentMethod": "Tiền mặt",
+      "items": [
+        {
+          "productId": "SP003",
+          "name": "Cà phê sữa đá SmartCafe",
+          "unit": "ly",
+          "qty": 3,
+          "unitPrice": 25000,
+          "costPrice": 11000
+        },
+        {
+          "productId": "SP006",
+          "name": "Khăn giấy rút Bless You 250 tờ",
+          "unit": "gói",
+          "qty": 2,
+          "unitPrice": 22000,
+          "costPrice": 14000
+        }
+      ],
+      "subtotal": 119000,
+      "discountCode": "",
+      "discountAmount": 0,
+      "vatRate": 8,
+      "vatAmount": 9520,
+      "total": 128520,
+      "profit": 58000
+    },
+    {
+      "id": "HD20261204",
+      "createdAt": "2026-12-25T10:25:00.000Z",
+      "customerId": "KH004",
+      "customerName": "Phạm Quốc Bảo",
+      "customerType": "VIP",
+      "paymentMethod": "QR Code",
+      "items": [
+        {
+          "productId": "SP007",
+          "name": "Bánh quy bơ Danisa 454g",
+          "unit": "hộp",
+          "qty": 2,
+          "unitPrice": 125000,
+          "costPrice": 92000
+        },
+        {
+          "productId": "SP005",
+          "name": "Sữa tươi Vinamilk không đường 1L",
+          "unit": "hộp",
+          "qty": 3,
+          "unitPrice": 36000,
+          "costPrice": 28000
+        }
+      ],
+      "subtotal": 358000,
+      "discountCode": "VIP10",
+      "discountAmount": 35800,
+      "vatRate": 8,
+      "vatAmount": 25776,
+      "total": 347976,
+      "profit": 54200
+    },
+    {
+      "id": "HD20261205",
+      "createdAt": "2026-12-25T11:50:00.000Z",
+      "customerId": "KH003",
+      "customerName": "Lê Thu Thảo",
+      "customerType": "Thường",
+      "paymentMethod": "Tiền mặt",
+      "items": [
+        {
+          "productId": "SP001",
+          "name": "Kem đánh răng P/S Bảo Vệ 123",
+          "unit": "hộp",
+          "qty": 3,
+          "unitPrice": 10000,
+          "costPrice": 6500
+        },
+        {
+          "productId": "SP008",
+          "name": "Bàn chải đánh răng Colgate",
+          "unit": "cái",
+          "qty": 2,
+          "unitPrice": 16000,
+          "costPrice": 9000
+        }
+      ],
+      "subtotal": 62000,
+      "discountCode": "THUONG5",
+      "discountAmount": 3100,
+      "vatRate": 8,
+      "vatAmount": 4712,
+      "total": 63612,
+      "profit": 21400
+    }
+  ],
+  "updatedAt": "2026-12-26T03:45:29.877Z"
+}
