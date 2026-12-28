@@ -200,6 +200,41 @@
   ],
   "orders": [
     {
+      "id": "HD50211636",
+      "createdAt": "2026-12-28T09:30:11.636Z",
+      "customerId": "KH100",
+      "customerName": "Nguyễn Văn Mẫu",
+      "customerType": "VIP",
+      "paymentMethod": "QR Code",
+      "items": [
+        {
+          "key": "SP002__chai",
+          "productId": "SP002",
+          "name": "Nước suối Aquafina 500ml",
+          "unit": "chai",
+          "unitPrice": 6000,
+          "costPrice": 3500,
+          "qty": 1
+        },
+        {
+          "key": "SP003__ly",
+          "productId": "SP003",
+          "name": "Cà phê sữa đá SmartCafe",
+          "unit": "ly",
+          "unitPrice": 25000,
+          "costPrice": 11000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 31000,
+      "discountCode": "HELLO15K",
+      "discountAmount": 15000,
+      "vatRate": 8,
+      "vatAmount": 1280,
+      "total": 17280,
+      "profit": 1500
+    },
+    {
       "id": "HD56171308",
       "createdAt": "2026-12-26T03:36:11.308Z",
       "customerId": "KH100",
@@ -435,5 +470,5 @@
       "profit": 21400
     }
   ],
-  "updatedAt": "2026-12-26T03:45:34.658Z"
+  "updatedAt": "2026-12-28T09:30:13.545Z"
 }
